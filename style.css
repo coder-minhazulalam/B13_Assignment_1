@@ -1,0 +1,130 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+.navbar
+{
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 25px;
+    border-bottom: 2px solid #590c0c;
+}
+
+.nav-links a
+{
+    color: #000000;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px 15px;
+}
+
+.nav-links a:active
+{
+    color: #b81717;
+}
+
+.Primary_button
+{
+    background: #469165;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.Primary_button:hover
+{
+    background: #b81717;
+}
+
+/*  */
+
+
+.hero_section
+{
+    height: 500px;
+    background-image: url("./assets/hero-bg.png"),
+    linear-gradient(0deg, rgba(0, 25, 49, 0.80) 0%, rgba(0, 25, 49, 0.80) 100%);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: auto;
+}
+
+.hero_text
+{
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: auto;
+}
+
+.text1
+{
+    color: #469165;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFFFFF;
+    border-radius: 5px;
+    padding: 5px 10px;
+    gap: 5px;
+}
+
+.text2
+{
+    color: #FFFFFF;
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.text3
+{
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.text4
+{
+    display: flex;
+    gap: 20px;
+}
+
+.secondary_button
+{
+    background: transparent;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid #FFFFFF;
+}
