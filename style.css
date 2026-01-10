@@ -2,6 +2,7 @@
 {
     margin: 0;
     padding: 0;
+    font-family: Inter;
 }
 
 .navbar
@@ -10,7 +11,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 14px 25px;
+    padding: 15px 50px;
     border-bottom: 2px solid #590c0c;
 }
 
@@ -87,8 +88,8 @@
     justify-content: center;
     align-items: center;
     background-color: #FFFFFF;
-    border-radius: 5px;
-    padding: 5px 10px;
+    border-radius: 25px;
+    padding: 7px 15px;
     gap: 5px;
 }
 
@@ -189,9 +190,9 @@ article p{
 }
 
 .card_1 p{
-    color: #627382;
+    color: var(--627382, #627382);
     font-size: 14px;
-    font-weight: 700;
+    font-weight: 500;
     margin-top: 10px;
 }
 
@@ -236,5 +237,34 @@ article p{
     align-items: center;
     text-align: center;
     border-radius: 8px;
-    gap: 10px;
+    gap: 5px;
+}
+
+
+.footer_section
+{
+    background: var(--Style, #001931);
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.footer_section_1
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+    padding: 80px 150px 5px 100px;
+}
+
+
+#footer_line {
+    height: 1px;
+    background-color: #E5E7EB;
+    opacity: 0.2;
+    margin: 80px 100px 5px 100px;
 }
